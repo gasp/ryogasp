@@ -74,6 +74,9 @@ check /IMG/jpg/a/2/a/161012_reggie_nx.jpg      200 image/jpeg
 check /IMG/jpg/161012_reggie_nx.jpg            301 '' '' /IMG/jpg/a/2/a/161012_reggie_nx.jpg
 check /local/cache-vignettes/L10xH6/scaphavignon-83037.jpg 200 image/jpeg
 check /local/cache-vignettes/L1xH1/missing.jpg 404 text/html 'ryogasp-404'
+check /IMG/x.php                               403 text/html 'ryogasp-403'
+check /IMG/x.PHAR                              403 text/html 'ryogasp-403'
+check /local/x.phps                            403 text/html 'ryogasp-403'
 # static assets
 check /squelettes/css/journal/style.css        200 text/css
 check /squelettes/favicon.svg                  200 image/svg+xml
